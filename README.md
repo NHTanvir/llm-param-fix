@@ -36,6 +36,21 @@ for change in result.changes:
 - For Azure deployment names, pass the real model: `as_model="gpt-6-astra"`.
 - For the OpenAI Responses API, pass `api="responses"`.
 
+## Use it from the shell
+
+```bash
+llm-param-fix check request.json --provider openai          # what would be rejected
+llm-param-fix check request.json --provider openai --json   # print the fixed request
+llm-param-fix diff --provider anthropic --from claude-opus-4-5 --to claude-opus-4-7
+llm-param-fix rules --provider gemini --model gemini-4-carbon
+```
+
+Exit codes of `check`: `0` nothing to change, `1` changes needed, `2` bad input, `3` no safe fix.
+
+## Add or correct a rule
+
+Rules live in [`rules.json`](src/llm_param_fix/data/rules.json). Each one needs a docs link in `source` and the day you checked it in `verified`.
+
 ## License
 
 MIT

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-param-fix"
+version = "0.1.0"
+description = "llm-param-fix is a Python library that rewrites the request parameters an OpenAI, Claude or Gemini model would reject."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+keywords = ["llm", "openai", "claude", "gemini", "max_completion_tokens", "temperature"]
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/llm-param-fix"

@@ -11,5 +11,8 @@ license = "MIT"
 requires-python = ">=3.11"
 keywords = ["llm", "openai", "claude", "gemini", "max_completion_tokens", "temperature"]
 
+[project.scripts]
+llm-param-fix = "llm_param_fix.cli:main"
+
 [project.urls]
 Repository = "https://github.com/NHTanvir/llm-param-fix"
